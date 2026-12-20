@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
 export default defineConfig({
+  site: 'https://docs.0d4y.dev',
   integrations: [
     starlight({
       title: 'th30d4y Docs',
