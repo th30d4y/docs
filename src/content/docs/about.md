@@ -10,7 +10,7 @@ th30d4y is a GitHub organization hosting open-source software projects.
 
 | Project | Description | License |
 |---------|-------------|---------|
-| [website](https://github.com/th30d4y/website) | GitHub intelligence dashboard (0d4y.dev) | — |
+| [website](https://github.com/th30d4y/website) | GitHub intelligence dashboard (app.0d4y.dev) | — |
 | [ExecuTrace](https://github.com/th30d4y/ExecuTrace) | Developer workflow recorder and replayer | MPL-2.0 |
 | [BURP-AI](https://github.com/th30d4y/BURP-AI) | AI-powered Burp Suite extension | — |
 | [OpenLearnX](https://github.com/th30d4y/OpenLearnX) | Decentralized learning platform | AGPL-3.0 |

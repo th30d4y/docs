@@ -1,10 +1,10 @@
 ---
-title: website (0d4y.dev)
+title: website (app.0d4y.dev)
 description: GitHub intelligence dashboard and developer portfolio powered by the GitHub API.
 draft: false
 ---
 
-The `website` repository is a GitHub intelligence dashboard and developer portfolio for [0d4y.dev](https://0d4y.dev), driven entirely by live GitHub API data from the `th30d4y` account.
+The `website` repository is a GitHub intelligence dashboard and developer portfolio for [app.0d4y.dev](https://app.0d4y.dev), driven entirely by live GitHub API data from the `th30d4y` account.
 
 **Language:** TypeScript  
 **Repository:** [github.com/th30d4y/website](https://github.com/th30d4y/website)

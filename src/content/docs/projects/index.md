@@ -8,9 +8,9 @@ The th30d4y organization hosts the following repositories.
 
 ## Active Projects
 
-### website (0d4y.dev)
+### website (app.0d4y.dev)
 
-GitHub intelligence dashboard and developer portfolio for [0d4y.dev](https://0d4y.dev), driven by live GitHub API data.
+GitHub intelligence dashboard and developer portfolio for [app.0d4y.dev](https://app.0d4y.dev), driven by live GitHub API data.
 
 - **Language:** TypeScript (Next.js 16)
 - [View on GitHub](https://github.com/th30d4y/website) · [Documentation](/projects/website)

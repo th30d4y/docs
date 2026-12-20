@@ -6,7 +6,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'th30d4y Docs',
-      description: 'Documentation for th30d4y open-source projects.',
+      description: 'Documentation for th30d4y open-source projects and the 0d4y.dev mirrors.',
       logo: {
         src: './src/assets/logo.png',
         alt: 'th30d4y',
@@ -29,7 +29,7 @@ export default defineConfig({
           collapsed: false,
           items: [
             { label: 'Overview', slug: 'projects' },
-            { label: 'website (0d4y.dev)', slug: 'projects/website' },
+            { label: 'website (app.0d4y.dev)', slug: 'projects/website' },
             { label: 'ExecuTrace', slug: 'projects/executrace' },
             { label: 'BURP-AI', slug: 'projects/burp-ai' },
             { label: 'OpenLearnX', slug: 'projects/openlearnx' },
@@ -46,6 +46,19 @@ export default defineConfig({
                 { label: '0Commits', slug: 'projects/0commits' },
               ],
             },
+          ],
+        },
+        {
+          label: '0d4y.dev mirrors',
+          collapsed: false,
+          items: [
+            { label: 'What is this', slug: 'mirrors' },
+            { label: 'How it works', slug: 'mirrors/how-it-works' },
+            { label: 'All mirrors', slug: 'mirrors/mirror-list' },
+            { label: 'Guardrails', slug: 'mirrors/guardrails' },
+            { label: 'Removals and takedowns', slug: 'mirrors/takedowns' },
+            { label: 'Adding a mirror', slug: 'mirrors/adding-a-mirror' },
+            { label: 'Status and logs', slug: 'mirrors/status-and-logs' },
           ],
         },
         { label: 'Development', slug: 'development' },

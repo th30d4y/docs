@@ -22,7 +22,7 @@ This repository contains the source and built output for the th30d4y organizatio
 
 | Project | Description |
 |---------|-------------|
-| [website](https://github.com/th30d4y/website) | GitHub intelligence dashboard (0d4y.dev) |
+| [website](https://github.com/th30d4y/website) | GitHub intelligence dashboard (app.0d4y.dev) |
 | [ExecuTrace](https://github.com/th30d4y/ExecuTrace) | CLI for recording and replaying developer workflows |
 | [BURP-AI](https://github.com/th30d4y/BURP-AI) | AI-powered Burp Suite extension |
 | [OpenLearnX](https://github.com/th30d4y/OpenLearnX) | Decentralized learning platform with blockchain certificates |
